@@ -20,3 +20,4 @@ updates:
     directory: "/rust/lambdas/courtdoc-anonymiser"
     schedule:
       interval: "weekly"
+      
