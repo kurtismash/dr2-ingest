@@ -4,7 +4,8 @@ Digital Records Repository (DR2) is the Preservation Service for digital and dig
 
 ![Diagram of DR2 components in AWS](/docs/images/dr2-end-to-end.svg)
 
-This project consists of multiple repositories:
+This project co
+nsists of multiple repositories:
 
 - [dr2-preservica-client](https://github.com/nationalarchives/dr2-preservica-client) contains a wrapper library for the Preservica API, designed to abstract Preservation System specific features from our business logic.
 - [nationalarchives/dr2-custodial-copy](https://github.com/nationalarchives/dr2-custodial-copy) contains the source code for the Custodial Copy Service. A service designed to run on-premise as an extracted decoupled copy of all digital files and metadata.
